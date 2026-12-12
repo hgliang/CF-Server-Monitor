@@ -123,6 +123,8 @@ export default {
   note: 'Note',
   tagsPlaceholder: 'Separated by comma',
   notePlaceholder: 'Internal note, only shown in Admin',
+  cardCustomText: 'Dashboard card custom text',
+  cardCustomTextPlaceholder: 'Shown below DISK on the VPS card; wraps automatically',
   addServer: 'ADD SERVER',
   batchDelete: 'BATCH DELETE',
   toggleAll: 'TOGGLE ALL',

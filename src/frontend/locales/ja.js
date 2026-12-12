@@ -123,6 +123,8 @@ export default {
   note: 'メモ',
   tagsPlaceholder: 'カンマ区切り',
   notePlaceholder: '内部メモ（管理パネルでのみ表示）',
+  cardCustomText: 'ダッシュボードカードのカスタムテキスト',
+  cardCustomTextPlaceholder: 'VPSカードのDISKの下に表示され、自動的に折り返します',
   addServer: 'サーバー追加',
   batchDelete: '一括削除',
   toggleAll: '全選択切替',

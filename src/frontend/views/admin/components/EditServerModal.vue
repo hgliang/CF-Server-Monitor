@@ -35,6 +35,11 @@
         <textarea name="edit_note" autocomplete="off" v-model="editForm.note" class="form-textarea" rows="2" :placeholder="trans.notePlaceholder"></textarea>
       </div>
 
+      <div class="form-group">
+        <label class="form-label">{{ trans.cardCustomText }}</label>
+        <textarea name="edit_custom_display_text" autocomplete="off" v-model="editForm.custom_display_text" class="form-textarea" rows="2" :placeholder="trans.cardCustomTextPlaceholder"></textarea>
+      </div>
+
       <div class="form-row mobile-two-row">
         <div class="form-group flex-1">
           <label class="form-label">{{ trans.currency }}</label>

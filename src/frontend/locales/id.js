@@ -123,6 +123,8 @@ export default {
   note: 'Catatan',
   tagsPlaceholder: 'Dipisahkan koma',
   notePlaceholder: 'Catatan internal, hanya tampil di Admin',
+  cardCustomText: 'Teks kustom kartu dashboard',
+  cardCustomTextPlaceholder: 'Ditampilkan di bawah DISK pada kartu VPS dan membungkus otomatis',
   addServer: 'TAMBAH SERVER',
   batchDelete: 'HAPUS MASSAL',
   toggleAll: 'AKTIFKAN SEMUA',

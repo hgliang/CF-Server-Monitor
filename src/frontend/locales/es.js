@@ -123,6 +123,8 @@ export default {
   note: 'Nota',
   tagsPlaceholder: 'Separadas por comas',
   notePlaceholder: 'Nota interna, solo visible en Admin',
+  cardCustomText: 'Texto personalizado de la tarjeta',
+  cardCustomTextPlaceholder: 'Se muestra debajo de DISK en la tarjeta VPS y se ajusta automáticamente',
   addServer: 'AGREGAR SERVIDOR',
   batchDelete: 'ELIMINAR EN LOTE',
   toggleAll: 'ALTERNAR TODO',

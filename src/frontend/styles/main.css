@@ -1447,6 +1447,23 @@ body::before {
 }
 
 
+/* Per-server custom text shown directly below disk usage */
+.server-card-custom-text {
+    margin: 7px 0 9px;
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.55;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    text-align: left;
+}
+
+.server-card-custom-text-ring {
+    margin: 10px 0 0;
+    padding: 0 2px;
+}
+
 /* VPS uptime shown on every dashboard server card */
 .server-card-uptime {
     display: flex;

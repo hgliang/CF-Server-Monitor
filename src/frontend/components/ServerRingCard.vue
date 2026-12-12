@@ -78,6 +78,7 @@
         <div class="metric-ring-subtext">{{ diskUsageText }}</div>
       </div>
     </div>
+    <div v-if="server.custom_display_text" class="server-card-custom-text server-card-custom-text-ring">{{ server.custom_display_text }}</div>
 
     <div class="server-card-network-panel">
       <div class="server-card-network-row">

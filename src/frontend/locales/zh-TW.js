@@ -124,6 +124,8 @@ export default {
   note: '備註',
   tagsPlaceholder: '以英文逗號隔開',
   notePlaceholder: '內部備註，僅在管理端顯示',
+  cardCustomText: '首頁卡片自訂文字',
+  cardCustomTextPlaceholder: '填寫後顯示在首頁 VPS 卡片的 DISK 下方，支援自動換行',
   addServer: '新增伺服器',
   batchDelete: '批次刪除',
   toggleAll: '全選/取消',

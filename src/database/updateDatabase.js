@@ -65,6 +65,7 @@ export async function addServerColumns(db) {
       region: "TEXT DEFAULT ''",
       tags: "TEXT DEFAULT ''",
       note: "TEXT DEFAULT ''",
+      custom_display_text: "TEXT DEFAULT ''",
       billing_cycle: "TEXT DEFAULT 'month'",
       auto_renewal: "TEXT DEFAULT '0'",
       currency: "TEXT DEFAULT '¥'",

@@ -59,6 +59,7 @@
           <span class="stat-value">{{ diskPercent.toFixed(2) }}%</span>
         </div>
       </div>
+      <div v-if="server.custom_display_text" class="server-card-custom-text">{{ server.custom_display_text }}</div>
       <div class="stat-row" v-if="sysConfig.show_tf">
         <span class="stat-key">USE</span>
         <div class="stat-content stat-content-meter">
